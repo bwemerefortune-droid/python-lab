@@ -1,7 +1,10 @@
-from utils import calculate_square, calculate_cube
+from utils import calculate_square, calculate_cube, greet
 
 
 def main():
+    name = input("Enter your name: ")
+    print(greet(name))
+
     number = float(input("Enter a number: "))
 
     square = calculate_square(number)

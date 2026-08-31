@@ -1,4 +1,4 @@
-from utils import calculate_square, calculate_cube, greet
+from utils import square, is_even, celsius_to_fahrenheit, greet
 
 
 def main():
@@ -7,11 +7,14 @@ def main():
 
     number = float(input("Enter a number: "))
 
-    square = calculate_square(number)
-    cube = calculate_cube(number)
+    print(f"Square: {square(number)}")
 
-    print(f"Square: {square}")
-    print(f"Cube: {cube}")
+    if is_even(number):
+        print("The number is even.")
+    else:
+        print("The number is odd.")
+
+    print(f"Fahrenheit: {celsius_to_fahrenheit(number)}")
 
 
 if __name__ == "__main__":
